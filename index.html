@@ -359,6 +359,15 @@ const SCENARIOS = [
   T("I see. When can we expect it?","그렇군요. 언제쯤 받을 수 있을까요?","금요일까지는 도착할 거라고 말해 보세요.",["It should arrive by Friday.","You should receive it by Friday."],[["by friday","금요일까지"]]),
   T("Alright. Please let me know if there are any changes.","알겠어요. 변경 사항 있으면 알려 주세요.","물론이라고 하고 이메일로 업데이트를 보내겠다고 말해 보세요.",["Of course. I'll send you an update by email.","Certainly. I will email you with any updates."],[["email","이메일"],["update","업데이트"]])
  ]},
+{id:"b2c", cat:"business", lv:2, title:"Asking for a Deadline Extension", ko:"팀장님께 마감 연장 부탁하기", partner:"Rachel",
+ situ:"보고서 마감이 내일인데 시간이 더 필요해요. 팀장 레이첼(Rachel)에게 사정을 말하고 마감 연장을 부탁해 보세요.",
+ turns:[
+  T("Hey, have a seat. What did you want to talk about?","자, 앉아요. 무슨 얘기 하고 싶었어요?","보고서 마감 건이라고 말해 보세요.",["It's about the report deadline.","I wanted to talk to you about the report deadline."],[["deadline|due date","마감"],["report","보고서"]]),
+  T("Sure. It's due tomorrow, right?","그래요. 내일 마감이죠?","네, 그런데 시간이 조금 더 필요하다고 말해 보세요.",["Yes, but I need a little more time.","That's right, but I need some more time to finish it."],[["more time|extra time|extension","시간이 더"]]),
+  T("I see. What's holding you up?","그렇군요. 뭐 때문에 늦어지고 있어요?","영업팀 수치를 아직 기다리고 있다고 설명해 보세요.",["I'm still waiting for the numbers from the sales team.","I haven't gotten the data from the sales team yet."],[["waiting|yet","아직 기다리는 중"],["sales team|sales","영업팀"]]),
+  T("Okay. How much extra time do you need?","알겠어요. 시간이 얼마나 더 필요해요?","목요일까지는 끝낼 수 있다고 말해 보세요.",["I can have it ready by Thursday.","I should be able to finish it by Thursday."],[["thursday","목요일"]]),
+  T("That's fine. Just keep me posted, okay?","괜찮아요. 진행 상황만 계속 알려 줘요, 알았죠?","그러겠다고 하고 이해해 줘서 고맙다고 말해 보세요.",["Will do. Thanks for understanding.","Sure. Thank you for being so understanding."],[["thank","고마워요"],["understand","이해"]])
+ ]},
 {id:"b3a", cat:"business", lv:3, title:"Negotiating a Price", ko:"가격 협상하기", partner:"Mr. Thompson",
  situ:"우리 회사 제품 견적을 받은 바이어 톰슨(Mr. Thompson)이 가격이 비싸다고 해요. 조건을 제시하며 협상해 보세요.",
  turns:[
@@ -657,6 +666,17 @@ L4("We have a room on the 15th floor available. We'll also give you free breakfa
 L4("Thank you. I appreciate you taking care of this.", {enK:"땡큐. 아이 어프리시에잇 유 테이킹 케어 오브 디스.", ja:"ありがとうございます。対応していただいて感謝します。", jaR:"ありがとうございます。たいおうしていただいてかんしゃします。", jaK:"아리가토 고자이마스. 다이오시테 이타다이테 간샤시마스.", zh:"谢谢。感谢你们帮我处理这件事。", py:"Xièxie. Gǎnxiè nǐmen bāng wǒ chǔlǐ zhè jiàn shì.", zhK:"셰셰. 간셰 니먼 방 워 추리 쩌 젠 스.", ko:"감사합니다. 신경 써서 처리해 주셔서 고마워요."});
 L4("Someone will help you with your bags in ten minutes.", {enK:"썸원 윌 헬프 유 위드 유어 백스 인 텐 미닛츠.", ja:"10分後に係の者がお荷物をお運びします。", jaR:"じゅっぷんごにかかりのものがおにもつをおはこびします。", jaK:"짓푼고니 가카리노 모노가 오니모쓰오 오하코비시마스.", zh:"十分钟后会有工作人员来帮您搬行李。", py:"Shí fēnzhōng hòu huì yǒu gōngzuò rényuán lái bāng nín bān xíngli.", zhK:"스 펀중 허우 후이 여우 꿍쭤 런위안 라이 방 닌 반 싱리.", ko:"10분 뒤에 직원이 짐을 옮겨 드릴 거예요."});
 L4("Great. I'll wait in the lobby.", {enK:"그레잇. 아일 웨잇 인 더 로비.", ja:"わかりました。ロビーで待っています。", jaR:"わかりました。ロビーでまっています。", jaK:"와카리마시타. 로비데 맛테 이마스.", zh:"好的。我在大堂等。", py:"Hǎo de. Wǒ zài dàtáng děng.", zhK:"하오 더. 워 짜이 다탕 덩.", ko:"좋아요. 로비에서 기다릴게요."});
+/* b2c */
+L4("Hey, have a seat. What did you want to talk about?", {enK:"헤이, 해브 어 씻. 왓 디드 유 원트 투 토크 어바웃?", ja:"どうぞ、座って。話って何？", jaR:"どうぞ、すわって。はなしってなに？", jaK:"도조, 스왓테. 하나싯테 나니?", zh:"来，坐吧。你想谈什么？", py:"Lái, zuò ba. Nǐ xiǎng tán shénme?", zhK:"라이, 쭤 바. 니 샹 탄 선머?", ko:"자, 앉아요. 무슨 얘기 하고 싶었어요?"});
+L4("It's about the report deadline.", {enK:"잇츠 어바웃 더 리포트 데드라인.", ja:"報告書の締め切りのことです。", jaR:"ほうこくしょのしめきりのことです。", jaK:"호코쿠쇼노 시메키리노 고토데스.", zh:"是关于报告截止日期的事。", py:"Shì guānyú bàogào jiézhǐ rìqī de shì.", zhK:"스 관위 바오가오 제즈 르치 더 스.", ko:"보고서 마감 건이에요."});
+L4("Sure. It's due tomorrow, right?", {enK:"슈어. 잇츠 듀 터마로우, 라잇?", ja:"いいよ。明日が締め切りだよね？", jaR:"いいよ。あしたがしめきりだよね？", jaK:"이이요. 아시타가 시메키리다요네?", zh:"好啊。是明天截止，对吧？", py:"Hǎo a. Shì míngtiān jiézhǐ, duì ba?", zhK:"하오 아. 스 밍톈 제즈, 뚜이 바?", ko:"그래요. 내일 마감이죠?"});
+L4("Yes, but I need a little more time.", {enK:"예스, 벗 아이 니드 어 리틀 모어 타임.", ja:"はい、でももう少し時間が必要です。", jaR:"はい、でももうすこしじかんがひつようです。", jaK:"하이, 데모 모 스코시 지칸가 히쓰요데스.", zh:"是的，不过我还需要一点时间。", py:"Shì de, búguò wǒ hái xūyào yìdiǎn shíjiān.", zhK:"스 더, 부궈 워 하이 쉬야오 이뎬 스젠.", ko:"네, 그런데 시간이 조금 더 필요해요."});
+L4("I see. What's holding you up?", {enK:"아이 씨. 왓츠 홀딩 유 업?", ja:"なるほど。何が原因で遅れてるの？", jaR:"なるほど。なにがげんいんでおくれてるの？", jaK:"나루호도. 나니가 겐인데 오쿠레테루노?", zh:"明白了。是什么耽误了？", py:"Míngbai le. Shì shénme dānwu le?", zhK:"밍바이 러. 스 선머 단우 러?", ko:"그렇군요. 뭐 때문에 늦어지고 있어요?"});
+L4("I'm still waiting for the numbers from the sales team.", {enK:"아임 스틸 웨이팅 포 더 넘버즈 프롬 더 세일즈 팀.", ja:"営業チームからの数字をまだ待っているんです。", jaR:"えいぎょうチームからのすうじをまだまっているんです。", jaK:"에이교 치무카라노 스지오 마다 맛테 이룬데스.", zh:"我还在等销售部的数据。", py:"Wǒ hái zài děng xiāoshòubù de shùjù.", zhK:"워 하이 짜이 덩 샤오서우부 더 수쥐.", ko:"영업팀 수치를 아직 기다리고 있어요."});
+L4("Okay. How much extra time do you need?", {enK:"오케이. 하우 머치 엑스트라 타임 두 유 니드?", ja:"わかった。あとどのくらい時間が必要？", jaR:"わかった。あとどのくらいじかんがひつよう？", jaK:"와캇타. 아토 도노쿠라이 지칸가 히쓰요?", zh:"好。你还需要多长时间？", py:"Hǎo. Nǐ hái xūyào duō cháng shíjiān?", zhK:"하오. 니 하이 쉬야오 둬 창 스젠?", ko:"알겠어요. 시간이 얼마나 더 필요해요?"});
+L4("I can have it ready by Thursday.", {enK:"아이 캔 해브 잇 레디 바이 써즈데이.", ja:"木曜日までには仕上げられます。", jaR:"もくようびまでにはしあげられます。", jaK:"모쿠요비마데니와 시아게라레마스.", zh:"我星期四之前能完成。", py:"Wǒ xīngqīsì zhīqián néng wánchéng.", zhK:"워 싱치쓰 즈첸 넝 완청.", ko:"목요일까지는 끝낼 수 있어요."});
+L4("That's fine. Just keep me posted, okay?", {enK:"댓츠 파인. 저스트 킵 미 포스티드, 오케이?", ja:"それでいいよ。途中経過だけは知らせてね。", jaR:"それでいいよ。とちゅうけいかだけはしらせてね。", jaK:"소레데 이이요. 도추 케이카다케와 시라세테네.", zh:"没问题。随时跟我说一下进展，好吗？", py:"Méi wèntí. Suíshí gēn wǒ shuō yíxià jìnzhǎn, hǎo ma?", zhK:"메이 원티. 쑤이스 껀 워 숴 이샤 진잔, 하오 마?", ko:"괜찮아요. 진행 상황만 계속 알려 줘요, 알았죠?"});
+L4("Will do. Thanks for understanding.", {enK:"윌 두. 땡스 포 언더스탠딩.", ja:"わかりました。ご理解ありがとうございます。", jaR:"わかりました。ごりかいありがとうございます。", jaK:"와카리마시타. 고리카이 아리가토 고자이마스.", zh:"好的。谢谢您的理解。", py:"Hǎo de. Xièxie nín de lǐjiě.", zhK:"하오 더. 셰셰 닌 더 리제.", ko:"그럴게요. 이해해 주셔서 감사해요."});
 (function checkLang4(){ try {
   const miss = []; SCENARIOS.forEach(s => s.turns.forEach(t => { [t.ai, t.answers[0]].forEach(en => { if (!LANG4[en]) miss.push(s.id + ": " + en); }); }));
   if (miss.length) console.warn("[TalkStep] 4개국어 번역이 없는 문장 " + miss.length + "개:\n" + miss.join("\n"));
